@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T11:11:30+00:00",
+  "generado": "2026-12-05T03:45:45+00:00",
   "nota_metodologica": "Detectar el edge en vivo requiere ~685 operaciones (34 años). Estas métricas NO validan la estrategia: detectan si dejó de comportarse como el backtest. El contraste es contra la distribución del backtest, no contra cero.",
   "acciones": {
     "n_cerradas": 14,
@@ -90,9 +90,9 @@
         "signal_date": "2026-10-16",
         "entry_date": "2026-10-19",
         "entry": 218.10000610351562,
-        "exit": 150.57000732421875,
-        "ret": -0.3096285964670972,
-        "bars_held": 33,
+        "exit": 138.80999755859375,
+        "ret": -0.36354885981657825,
+        "bars_held": 34,
         "estado": "abierta"
       },
       {
@@ -160,9 +160,9 @@
         "signal_date": "2026-11-19",
         "entry_date": "2026-11-20",
         "entry": 493.739990234375,
-        "exit": 467.1099853515625,
-        "ret": -0.05393528053130037,
-        "bars_held": 9,
+        "exit": 450.0,
+        "ret": -0.08858911795581303,
+        "bars_held": 10,
         "estado": "abierta"
       },
       {
@@ -170,9 +170,9 @@
         "signal_date": "2026-12-01",
         "entry_date": "2026-12-02",
         "entry": 94.5,
-        "exit": 94.8499984741211,
-        "ret": 0.003703687556837032,
-        "bars_held": 2,
+        "exit": 95.72000122070312,
+        "ret": 0.01291006582754628,
+        "bars_held": 3,
         "estado": "abierta"
       }
     ],
@@ -205,10 +205,10 @@
   "cripto": {
     "n_ajustes": 66,
     "desde": "2026-08-07",
-    "tilt_pct": -0.2873458211695358,
-    "hold_pct": -0.1884673120232775,
-    "tilt_maxdd": -0.4766937581801016,
-    "hold_maxdd": -0.43137296221618904,
+    "tilt_pct": -0.3469986193332283,
+    "hold_pct": -0.29282760478778913,
+    "tilt_maxdd": -0.520497165987676,
+    "hold_maxdd": -0.5044964297192476,
     "serie": [
       {
         "d": "2026-08-07",
@@ -806,21 +806,21 @@
         "b": -0.16083
       },
       {
-        "d": "2026-12-04",
-        "a": -0.28735,
-        "b": -0.18847
+        "d": "2026-12-05",
+        "a": -0.347,
+        "b": -0.29283
       }
     ]
   },
   "regimen": {
-    "n_cambios": 3,
+    "n_cambios": 4,
     "desde": "2026-08-07",
-    "estado_actual": "RISK_ON",
-    "filtrado_pct": -0.045255796315006425,
-    "spy_pct": -0.04169940598415378,
-    "filtrado_maxdd": -0.0627527153001376,
+    "estado_actual": "RISK_OFF",
+    "filtrado_pct": -0.059592814979913866,
+    "spy_pct": -0.05608982956564135,
+    "filtrado_maxdd": -0.06894199234115406,
     "spy_maxdd": -0.11459526655375585,
-    "expuesto": 0.9156626506024096,
+    "expuesto": 0.9047619047619048,
     "serie": [
       {
         "d": "2026-08-07",
@@ -1236,6 +1236,11 @@
         "d": "2026-12-03",
         "a": -0.04526,
         "b": -0.0417
+      },
+      {
+        "d": "2026-12-04",
+        "a": -0.05959,
+        "b": -0.05609
       }
     ]
   }
