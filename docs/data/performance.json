@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T03:45:45+00:00",
+  "generado": "2026-12-06T03:24:22+00:00",
   "nota_metodologica": "Detectar el edge en vivo requiere ~685 operaciones (34 años). Estas métricas NO validan la estrategia: detectan si dejó de comportarse como el backtest. El contraste es contra la distribución del backtest, no contra cero.",
   "acciones": {
     "n_cerradas": 14,
@@ -203,12 +203,12 @@
     }
   },
   "cripto": {
-    "n_ajustes": 66,
+    "n_ajustes": 69,
     "desde": "2026-08-07",
-    "tilt_pct": -0.3469986193332283,
-    "hold_pct": -0.29282760478778913,
-    "tilt_maxdd": -0.520497165987676,
-    "hold_maxdd": -0.5044964297192476,
+    "tilt_pct": -0.3391883346709085,
+    "hold_pct": -0.27826936401457714,
+    "tilt_maxdd": -0.5168805822042876,
+    "hold_maxdd": -0.49829397068594317,
     "serie": [
       {
         "d": "2026-08-07",
@@ -806,9 +806,14 @@
         "b": -0.16083
       },
       {
-        "d": "2026-12-05",
-        "a": -0.347,
-        "b": -0.29283
+        "d": "2026-12-04",
+        "a": -0.34207,
+        "b": -0.28398
+      },
+      {
+        "d": "2026-12-06",
+        "a": -0.33919,
+        "b": -0.27827
       }
     ]
   },
