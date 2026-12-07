@@ -2079,6 +2079,15 @@
       "n_exits": 0,
       "ran_at": "2026-12-06T03:24:25+00:00",
       "regime_change": 0
+    },
+    {
+      "dry_run": 0,
+      "id": 124,
+      "n_crypto": 0,
+      "n_equity": 0,
+      "n_exits": 0,
+      "ran_at": "2026-12-07T03:45:02+00:00",
+      "regime_change": 0
     }
   ]
 }
