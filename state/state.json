@@ -816,14 +816,14 @@
     },
     {
       "asset": "NVDA",
-      "bars_held": 36,
+      "bars_held": 37,
       "entry_date": "2026-10-19",
       "entry_price": 218.10000610351562,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 9,
-      "last_bar_date": "2026-12-08",
+      "last_bar_date": "2026-12-09",
       "pnl_pct": null,
       "signal_date": "2026-10-16",
       "status": "open"
@@ -914,14 +914,14 @@
     },
     {
       "asset": "MSFT",
-      "bars_held": 12,
+      "bars_held": 13,
       "entry_date": "2026-11-20",
       "entry_price": 493.739990234375,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 16,
-      "last_bar_date": "2026-12-08",
+      "last_bar_date": "2026-12-09",
       "pnl_pct": null,
       "signal_date": "2026-11-19",
       "status": "open"
@@ -2112,6 +2112,15 @@
       "n_equity": 0,
       "n_exits": 0,
       "ran_at": "2026-12-09T07:00:55+00:00",
+      "regime_change": 0
+    },
+    {
+      "dry_run": 0,
+      "id": 127,
+      "n_crypto": 0,
+      "n_equity": 0,
+      "n_exits": 0,
+      "ran_at": "2026-12-10T10:40:56+00:00",
       "regime_change": 0
     }
   ]
