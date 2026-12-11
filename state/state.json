@@ -699,6 +699,16 @@
       "detail": "{\"RSI(2) < 10\": true, \"IBS < 0,20\": true, \"RSI(14) < 40\": false, \"z-score 20d < -1,5\": true, \"3+ ruedas bajando\": true, \"SPY castigado\": true}",
       "id": 17,
       "p_up": 0.639
+    },
+    {
+      "asset": "JNJ",
+      "bar_date": "2026-12-10",
+      "close": 257.19000244140625,
+      "conditions": 6,
+      "created_at": "2026-12-11T11:43:04+00:00",
+      "detail": "{\"RSI(2) < 10\": true, \"IBS < 0,20\": true, \"RSI(14) < 40\": true, \"z-score 20d < -1,5\": true, \"3+ ruedas bajando\": true, \"SPY castigado\": true}",
+      "id": 18,
+      "p_up": 0.679
     }
   ],
   "positions": [
@@ -816,14 +826,14 @@
     },
     {
       "asset": "NVDA",
-      "bars_held": 37,
+      "bars_held": 38,
       "entry_date": "2026-10-19",
       "entry_price": 218.10000610351562,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 9,
-      "last_bar_date": "2026-12-09",
+      "last_bar_date": "2026-12-10",
       "pnl_pct": null,
       "signal_date": "2026-10-16",
       "status": "open"
@@ -914,14 +924,14 @@
     },
     {
       "asset": "MSFT",
-      "bars_held": 13,
+      "bars_held": 14,
       "entry_date": "2026-11-20",
       "entry_price": 493.739990234375,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 16,
-      "last_bar_date": "2026-12-09",
+      "last_bar_date": "2026-12-10",
       "pnl_pct": null,
       "signal_date": "2026-11-19",
       "status": "open"
@@ -939,6 +949,20 @@
       "pnl_pct": 0.023068786298156452,
       "signal_date": "2026-12-01",
       "status": "closed"
+    },
+    {
+      "asset": "JNJ",
+      "bars_held": 0,
+      "entry_date": null,
+      "entry_price": null,
+      "exit_date": null,
+      "exit_price": null,
+      "hold_bars": 63,
+      "id": 18,
+      "last_bar_date": "2026-12-10",
+      "pnl_pct": null,
+      "signal_date": "2026-12-10",
+      "status": "open"
     }
   ],
   "regime_history": [
@@ -2121,6 +2145,15 @@
       "n_equity": 0,
       "n_exits": 0,
       "ran_at": "2026-12-10T10:40:56+00:00",
+      "regime_change": 0
+    },
+    {
+      "dry_run": 0,
+      "id": 128,
+      "n_crypto": 0,
+      "n_equity": 1,
+      "n_exits": 0,
+      "ran_at": "2026-12-11T11:43:11+00:00",
       "regime_change": 0
     }
   ]

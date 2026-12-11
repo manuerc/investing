@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T10:40:54+00:00",
+  "generado": "2026-12-11T11:43:08+00:00",
   "nota_metodologica": "Detectar el edge en vivo requiere ~685 operaciones (34 años). Estas métricas NO validan la estrategia: detectan si dejó de comportarse como el backtest. El contraste es contra la distribución del backtest, no contra cero.",
   "acciones": {
     "n_cerradas": 15,
@@ -90,9 +90,9 @@
         "signal_date": "2026-10-16",
         "entry_date": "2026-10-19",
         "entry": 218.10000610351562,
-        "exit": 132.82000732421875,
-        "ret": -0.3910132801134397,
-        "bars_held": 37,
+        "exit": 125.56999969482422,
+        "ret": -0.4242549464431211,
+        "bars_held": 38,
         "estado": "abierta"
       },
       {
@@ -160,9 +160,9 @@
         "signal_date": "2026-11-19",
         "entry_date": "2026-11-20",
         "entry": 493.739990234375,
-        "exit": 457.8900146484375,
-        "ret": -0.07260901748898196,
-        "bars_held": 13,
+        "exit": 441.6000061035156,
+        "ret": -0.10560210872550324,
+        "bars_held": 14,
         "estado": "abierta"
       },
       {
@@ -205,8 +205,8 @@
   "cripto": {
     "n_ajustes": 70,
     "desde": "2026-08-07",
-    "tilt_pct": -0.322555737040661,
-    "hold_pct": -0.2449130278803855,
+    "tilt_pct": -0.3304570666163862,
+    "hold_pct": -0.2608536216251035,
     "tilt_maxdd": -0.5220574763419465,
     "hold_maxdd": -0.5090020624926337,
     "serie": [
@@ -837,8 +837,13 @@
       },
       {
         "d": "2026-12-10",
-        "a": -0.32256,
-        "b": -0.24491
+        "a": -0.33123,
+        "b": -0.26194
+      },
+      {
+        "d": "2026-12-11",
+        "a": -0.33046,
+        "b": -0.26085
       }
     ]
   },
@@ -847,10 +852,10 @@
     "desde": "2026-08-07",
     "estado_actual": "RISK_OFF",
     "filtrado_pct": -0.059592814979913866,
-    "spy_pct": -0.06040698829139157,
+    "spy_pct": -0.0879562832190327,
     "filtrado_maxdd": -0.06894199234115406,
     "spy_maxdd": -0.11459526655375585,
-    "expuesto": 0.8735632183908046,
+    "expuesto": 0.8636363636363636,
     "serie": [
       {
         "d": "2026-08-07",
@@ -1286,6 +1291,11 @@
         "d": "2026-12-09",
         "a": -0.05959,
         "b": -0.06041
+      },
+      {
+        "d": "2026-12-10",
+        "a": -0.05959,
+        "b": -0.08796
       }
     ]
   }
