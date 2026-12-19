@@ -496,6 +496,13 @@
       "id": 71,
       "recorded_at": "2026-12-15T16:10:35+00:00",
       "weight": 0.6309523809523809
+    },
+    {
+      "asset": "ADA",
+      "bar_date": "2026-12-17",
+      "id": 72,
+      "recorded_at": "2026-12-19T01:31:31+00:00",
+      "weight": 0.7896825396825398
     }
   ],
   "crypto_weights": [
@@ -531,9 +538,9 @@
     },
     {
       "asset": "ADA",
-      "bar_date": "2026-12-14",
-      "updated_at": "2026-12-15T16:10:35+00:00",
-      "weight": 0.6309523809523809
+      "bar_date": "2026-12-17",
+      "updated_at": "2026-12-19T01:31:31+00:00",
+      "weight": 0.7896825396825398
     }
   ],
   "equity_signals": [
@@ -736,6 +743,16 @@
       "detail": "{\"RSI(2) < 10\": true, \"IBS < 0,20\": true, \"RSI(14) < 40\": false, \"z-score 20d < -1,5\": true, \"3+ ruedas bajando\": true, \"SPY castigado\": true}",
       "id": 20,
       "p_up": 0.639
+    },
+    {
+      "asset": "KO",
+      "bar_date": "2026-12-17",
+      "close": 92.79000091552734,
+      "conditions": 5,
+      "created_at": "2026-12-19T01:31:29+00:00",
+      "detail": "{\"RSI(2) < 10\": true, \"IBS < 0,20\": false, \"RSI(14) < 40\": true, \"z-score 20d < -1,5\": true, \"3+ ruedas bajando\": true, \"SPY castigado\": true}",
+      "id": 21,
+      "p_up": 0.639
     }
   ],
   "positions": [
@@ -853,14 +870,14 @@
     },
     {
       "asset": "NVDA",
-      "bars_held": 42,
+      "bars_held": 43,
       "entry_date": "2026-10-19",
       "entry_price": 218.10000610351562,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 9,
-      "last_bar_date": "2026-12-16",
+      "last_bar_date": "2026-12-17",
       "pnl_pct": null,
       "signal_date": "2026-10-16",
       "status": "open"
@@ -951,14 +968,14 @@
     },
     {
       "asset": "MSFT",
-      "bars_held": 18,
+      "bars_held": 19,
       "entry_date": "2026-11-20",
       "entry_price": 493.739990234375,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 16,
-      "last_bar_date": "2026-12-16",
+      "last_bar_date": "2026-12-17",
       "pnl_pct": null,
       "signal_date": "2026-11-19",
       "status": "open"
@@ -979,44 +996,58 @@
     },
     {
       "asset": "JNJ",
-      "bars_held": 4,
+      "bars_held": 5,
       "entry_date": "2026-12-11",
       "entry_price": 257.5799865722656,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 18,
-      "last_bar_date": "2026-12-16",
+      "last_bar_date": "2026-12-17",
       "pnl_pct": null,
       "signal_date": "2026-12-10",
       "status": "open"
     },
     {
       "asset": "AAPL",
-      "bars_held": 3,
+      "bars_held": 4,
       "entry_date": "2026-12-14",
       "entry_price": 339.7300109863281,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 19,
-      "last_bar_date": "2026-12-16",
+      "last_bar_date": "2026-12-17",
       "pnl_pct": null,
       "signal_date": "2026-12-11",
       "status": "open"
     },
     {
       "asset": "BRKB",
-      "bars_held": 3,
+      "bars_held": 4,
       "entry_date": "2026-12-14",
       "entry_price": 563.0,
       "exit_date": null,
       "exit_price": null,
       "hold_bars": 63,
       "id": 20,
-      "last_bar_date": "2026-12-16",
+      "last_bar_date": "2026-12-17",
       "pnl_pct": null,
       "signal_date": "2026-12-11",
+      "status": "open"
+    },
+    {
+      "asset": "KO",
+      "bars_held": 0,
+      "entry_date": null,
+      "entry_price": null,
+      "exit_date": null,
+      "exit_price": null,
+      "hold_bars": 63,
+      "id": 21,
+      "last_bar_date": "2026-12-17",
+      "pnl_pct": null,
+      "signal_date": "2026-12-17",
       "status": "open"
     }
   ],
@@ -2272,6 +2303,15 @@
       "n_equity": 0,
       "n_exits": 0,
       "ran_at": "2026-12-18T01:39:54+00:00",
+      "regime_change": 0
+    },
+    {
+      "dry_run": 0,
+      "id": 136,
+      "n_crypto": 1,
+      "n_equity": 1,
+      "n_exits": 0,
+      "ran_at": "2026-12-19T01:31:38+00:00",
       "regime_change": 0
     }
   ]
