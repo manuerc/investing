@@ -1,9 +1,9 @@
 {
-  "generado": "2026-12-19T01:31:34+00:00",
+  "generado": "2026-12-20T01:19:23+00:00",
   "nota_metodologica": "Detectar el edge en vivo requiere ~685 operaciones (34 años). Estas métricas NO validan la estrategia: detectan si dejó de comportarse como el backtest. El contraste es contra la distribución del backtest, no contra cero.",
   "acciones": {
     "n_cerradas": 15,
-    "n_abiertas": 5,
+    "n_abiertas": 6,
     "operaciones": [
       {
         "asset": "GOOGL",
@@ -90,9 +90,9 @@
         "signal_date": "2026-10-16",
         "entry_date": "2026-10-19",
         "entry": 218.10000610351562,
-        "exit": 137.77000427246094,
-        "ret": -0.36831728373692985,
-        "bars_held": 43,
+        "exit": 141.22000122070312,
+        "ret": -0.35249886626011073,
+        "bars_held": 44,
         "estado": "abierta"
       },
       {
@@ -160,9 +160,9 @@
         "signal_date": "2026-11-19",
         "entry_date": "2026-11-20",
         "entry": 493.739990234375,
-        "exit": 439.20001220703125,
-        "ret": -0.11046295440127096,
-        "bars_held": 19,
+        "exit": 452.1499938964844,
+        "ret": -0.08423461165895862,
+        "bars_held": 20,
         "estado": "abierta"
       },
       {
@@ -180,9 +180,9 @@
         "signal_date": "2026-12-10",
         "entry_date": "2026-12-11",
         "entry": 257.5799865722656,
-        "exit": 252.9199981689453,
-        "ret": -0.018091422650233446,
-        "bars_held": 5,
+        "exit": 254.11000061035156,
+        "ret": -0.013471489024014405,
+        "bars_held": 6,
         "estado": "abierta"
       },
       {
@@ -190,9 +190,9 @@
         "signal_date": "2026-12-11",
         "entry_date": "2026-12-14",
         "entry": 339.7300109863281,
-        "exit": 328.7300109863281,
-        "ret": -0.03237865258963735,
-        "bars_held": 4,
+        "exit": 337.760009765625,
+        "ret": -0.0057987259205734,
+        "bars_held": 5,
         "estado": "abierta"
       },
       {
@@ -200,9 +200,19 @@
         "signal_date": "2026-12-11",
         "entry_date": "2026-12-14",
         "entry": 563.0,
-        "exit": 566.6199951171875,
-        "ret": 0.00642983146924947,
-        "bars_held": 4,
+        "exit": 576.1699829101562,
+        "ret": 0.02339250960951378,
+        "bars_held": 5,
+        "estado": "abierta"
+      },
+      {
+        "asset": "KO",
+        "signal_date": "2026-12-17",
+        "entry_date": "2026-12-18",
+        "entry": 92.94999694824219,
+        "exit": 93.37999725341797,
+        "ret": 0.004626146522793473,
+        "bars_held": 1,
         "estado": "abierta"
       }
     ],
@@ -233,10 +243,10 @@
     }
   },
   "cripto": {
-    "n_ajustes": 72,
+    "n_ajustes": 73,
     "desde": "2026-08-07",
-    "tilt_pct": -0.3178898577037801,
-    "hold_pct": -0.23700659117463962,
+    "tilt_pct": -0.3164123633816034,
+    "hold_pct": -0.2339884629701322,
     "tilt_maxdd": -0.5222573740350525,
     "hold_maxdd": -0.5090020624926337,
     "serie": [
@@ -906,21 +916,26 @@
         "b": -0.27432
       },
       {
-        "d": "2026-12-19",
-        "a": -0.31789,
-        "b": -0.23701
+        "d": "2026-12-18",
+        "a": -0.32644,
+        "b": -0.25385
+      },
+      {
+        "d": "2026-12-20",
+        "a": -0.31641,
+        "b": -0.23399
       }
     ]
   },
   "regimen": {
-    "n_cambios": 4,
+    "n_cambios": 5,
     "desde": "2026-08-07",
-    "estado_actual": "RISK_OFF",
-    "filtrado_pct": -0.059592814979913866,
-    "spy_pct": -0.06767998316150658,
-    "filtrado_maxdd": -0.06894199234115406,
-    "spy_maxdd": -0.11618685442118093,
-    "expuesto": 0.8172043010752689,
+    "estado_actual": "RISK_ON",
+    "filtrado_pct": -0.059592765441500495,
+    "spy_pct": -0.05390984787134834,
+    "filtrado_maxdd": -0.06894197201976182,
+    "spy_maxdd": -0.11618689740653398,
+    "expuesto": 0.8191489361702128,
     "serie": [
       {
         "d": "2026-08-07",
@@ -1386,6 +1401,11 @@
         "d": "2026-12-17",
         "a": -0.05959,
         "b": -0.06768
+      },
+      {
+        "d": "2026-12-18",
+        "a": -0.05959,
+        "b": -0.05391
       }
     ]
   }
