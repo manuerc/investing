@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T02:55:43+00:00",
+  "generado": "2026-12-31T02:57:23+00:00",
   "nota_metodologica": "Detectar el edge en vivo requiere ~685 operaciones (34 años). Estas métricas NO validan la estrategia: detectan si dejó de comportarse como el backtest. El contraste es contra la distribución del backtest, no contra cero.",
   "acciones": {
     "n_cerradas": 20,
@@ -180,9 +180,9 @@
         "signal_date": "2026-12-10",
         "entry_date": "2026-12-11",
         "entry": 257.5799865722656,
-        "exit": 259.79998779296875,
-        "ret": 0.008618686763073757,
-        "bars_held": 12,
+        "exit": 257.92999267578125,
+        "ret": 0.001358824915605128,
+        "bars_held": 13,
         "estado": "abierta"
       },
       {
@@ -245,8 +245,8 @@
   "cripto": {
     "n_ajustes": 80,
     "desde": "2026-08-07",
-    "tilt_pct": -0.3292332993134375,
-    "hold_pct": -0.25000023512402125,
+    "tilt_pct": -0.3080801000567578,
+    "hold_pct": -0.2136809973940358,
     "tilt_maxdd": -0.5222573740350525,
     "hold_maxdd": -0.5090020624926337,
     "serie": [
@@ -971,9 +971,14 @@
         "b": -0.23702
       },
       {
-        "d": "2026-12-30",
-        "a": -0.32923,
-        "b": -0.25
+        "d": "2026-12-29",
+        "a": -0.32935,
+        "b": -0.25014
+      },
+      {
+        "d": "2026-12-31",
+        "a": -0.30808,
+        "b": -0.21368
       }
     ]
   },
@@ -981,11 +986,11 @@
     "n_cambios": 5,
     "desde": "2026-08-07",
     "estado_actual": "RISK_ON",
-    "filtrado_pct": -0.048112238260016205,
-    "spy_pct": -0.04235994341666083,
+    "filtrado_pct": -0.05672267310082435,
+    "spy_pct": -0.05102241145079778,
     "filtrado_maxdd": -0.06894197201976182,
     "spy_maxdd": -0.11618689740653398,
-    "expuesto": 0.83,
+    "expuesto": 0.8316831683168316,
     "serie": [
       {
         "d": "2026-08-07",
@@ -1486,6 +1491,11 @@
         "d": "2026-12-29",
         "a": -0.04811,
         "b": -0.04236
+      },
+      {
+        "d": "2026-12-30",
+        "a": -0.05672,
+        "b": -0.05102
       }
     ]
   }
